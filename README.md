@@ -1,2 +1,2 @@
 # commspay
-payment gateway
+payment gateway website designed and developed by chloeraina95
